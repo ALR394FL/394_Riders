@@ -1,14 +1,35 @@
 {
   "categoryOrder": [
-    "leadership",
     "chapter-rides",
-    "the-open-road",
+    "community-service",
     "uncategorized",
-    "Celebration",
+    "leadership",
     "fundraisers",
-    "community-service"
+    "Celebration",
+    "the-open-road"
   ],
   "albums": {
+    "chapter-rides": [
+      {
+        "path": "images/chapter-rides/coastal-ride.png",
+        "title": "Chapter Rides",
+        "caption": "Coastal Ride"
+      }
+    ],
+    "community-service": [
+      {
+        "path": "images/community-service/community-service.png",
+        "title": "Community Service",
+        "caption": "Community Service"
+      }
+    ],
+    "uncategorized": [
+      {
+        "path": "images/uncategorized/new miles qrcode.png",
+        "title": "Uncategorized",
+        "caption": "New Miles Qrcode"
+      }
+    ],
     "leadership": [
       {
         "path": "images/leadership/leader_angelina-scianimanico.jpg",
@@ -51,34 +72,6 @@
         "caption": "Leader Jon Scannell"
       }
     ],
-    "chapter-rides": [
-      {
-        "path": "images/chapter-rides/coastal-ride.png",
-        "title": "Chapter Rides",
-        "caption": "Coastal Ride"
-      }
-    ],
-    "the-open-road": [
-      {
-        "path": "images/the-open-road/hero-road.png",
-        "title": "The Open Road",
-        "caption": "Hero Road"
-      }
-    ],
-    "uncategorized": [
-      {
-        "path": "images/uncategorized/new miles qrcode.png",
-        "title": "Uncategorized",
-        "caption": "New Miles Qrcode"
-      }
-    ],
-    "Celebration": [
-      {
-        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
-        "title": "Celebration",
-        "caption": "Pxl 20260726 015521523.mp"
-      }
-    ],
     "fundraisers": [
       {
         "path": "images/fundraisers/ event_brevard_angels_poker_run.jpg",
@@ -91,11 +84,18 @@
         "caption": "Overdose.vigil"
       }
     ],
-    "community-service": [
+    "Celebration": [
       {
-        "path": "images/community-service/community-service.png",
-        "title": "Community Service",
-        "caption": "Community Service"
+        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
+        "title": "Celebration",
+        "caption": "Pxl 20260726 015521523.mp"
+      }
+    ],
+    "the-open-road": [
+      {
+        "path": "images/the-open-road/hero-road.png",
+        "title": "The Open Road",
+        "caption": "Hero Road"
       }
     ]
   }
