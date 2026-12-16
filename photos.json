@@ -1,19 +1,26 @@
 {
   "categoryOrder": [
-    "chapter-rides",
+    "Celebration",
+    "the-open-road",
     "community-service",
     "uncategorized",
     "leadership",
-    "fundraisers",
-    "Celebration",
-    "the-open-road"
+    "chapter-rides",
+    "fundraisers"
   ],
   "albums": {
-    "chapter-rides": [
+    "Celebration": [
       {
-        "path": "images/chapter-rides/coastal-ride.png",
-        "title": "Chapter Rides",
-        "caption": "Coastal Ride"
+        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
+        "title": "Celebration",
+        "caption": "Pxl 20260726 015521523.mp"
+      }
+    ],
+    "the-open-road": [
+      {
+        "path": "images/the-open-road/hero-road.png",
+        "title": "The Open Road",
+        "caption": "Hero Road"
       }
     ],
     "community-service": [
@@ -72,6 +79,13 @@
         "caption": "Leader Jon Scannell"
       }
     ],
+    "chapter-rides": [
+      {
+        "path": "images/chapter-rides/coastal-ride.png",
+        "title": "Chapter Rides",
+        "caption": "Coastal Ride"
+      }
+    ],
     "fundraisers": [
       {
         "path": "images/fundraisers/ event_brevard_angels_poker_run.jpg",
@@ -82,20 +96,6 @@
         "path": "images/fundraisers/overdose.vigil.jpg",
         "title": "Fundraisers",
         "caption": "Overdose.vigil"
-      }
-    ],
-    "Celebration": [
-      {
-        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
-        "title": "Celebration",
-        "caption": "Pxl 20260726 015521523.mp"
-      }
-    ],
-    "the-open-road": [
-      {
-        "path": "images/the-open-road/hero-road.png",
-        "title": "The Open Road",
-        "caption": "Hero Road"
       }
     ]
   }

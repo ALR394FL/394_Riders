@@ -1,20 +1,12 @@
 {
   "documentOrder": [
-    "Meeting_minutes",
     "community-service",
     "membership-applications",
     "ride-waivers",
+    "Meeting_minutes",
     "Meeting_Agenda"
   ],
   "archives": {
-    "Meeting_minutes": [
-      {
-        "path": "documents/Meeting_minutes/minutes_June_2026.pdf",
-        "title": "Minutes June 2026",
-        "type": "PDF",
-        "label": "Meeting Minutes"
-      }
-    ],
     "community-service": [
       {
         "path": "documents/community-service/Senior support system.pdf",
@@ -43,6 +35,14 @@
         "title": "Waiver Liability Signature Page For Events",
         "type": "PDF",
         "label": "Ride Waivers"
+      }
+    ],
+    "Meeting_minutes": [
+      {
+        "path": "documents/Meeting_minutes/minutes_June_2026.pdf",
+        "title": "Minutes June 2026",
+        "type": "PDF",
+        "label": "Meeting Minutes"
       }
     ],
     "Meeting_Agenda": [
