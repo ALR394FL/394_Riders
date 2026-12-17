@@ -1,19 +1,26 @@
 {
   "categoryOrder": [
-    "chapter-rides",
+    "Celebration",
+    "the-open-road",
     "community-service",
     "uncategorized",
-    "leadership",
     "fundraisers",
-    "Celebration",
-    "the-open-road"
+    "chapter-rides",
+    "leadership"
   ],
   "albums": {
-    "chapter-rides": [
+    "Celebration": [
       {
-        "path": "images/chapter-rides/coastal-ride.png",
-        "title": "Chapter Rides",
-        "caption": "Coastal Ride"
+        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
+        "title": "Celebration",
+        "caption": "Pxl 20260726 015521523.mp"
+      }
+    ],
+    "the-open-road": [
+      {
+        "path": "images/the-open-road/hero-road.png",
+        "title": "The Open Road",
+        "caption": "Hero Road"
       }
     ],
     "community-service": [
@@ -28,6 +35,25 @@
         "path": "images/uncategorized/new miles qrcode.png",
         "title": "Uncategorized",
         "caption": "New Miles Qrcode"
+      }
+    ],
+    "fundraisers": [
+      {
+        "path": "images/fundraisers/ event_brevard_angels_poker_run.jpg",
+        "title": "Fundraisers",
+        "caption": "Event Brevard Angels Poker Run"
+      },
+      {
+        "path": "images/fundraisers/overdose.vigil.jpg",
+        "title": "Fundraisers",
+        "caption": "Overdose.vigil"
+      }
+    ],
+    "chapter-rides": [
+      {
+        "path": "images/chapter-rides/coastal-ride.png",
+        "title": "Chapter Rides",
+        "caption": "Coastal Ride"
       }
     ],
     "leadership": [
@@ -70,32 +96,6 @@
         "path": "images/leadership/leader_jon-scannell.jpg",
         "title": "Leadership",
         "caption": "Leader Jon Scannell"
-      }
-    ],
-    "fundraisers": [
-      {
-        "path": "images/fundraisers/ event_brevard_angels_poker_run.jpg",
-        "title": "Fundraisers",
-        "caption": "Event Brevard Angels Poker Run"
-      },
-      {
-        "path": "images/fundraisers/overdose.vigil.jpg",
-        "title": "Fundraisers",
-        "caption": "Overdose.vigil"
-      }
-    ],
-    "Celebration": [
-      {
-        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
-        "title": "Celebration",
-        "caption": "Pxl 20260726 015521523.mp"
-      }
-    ],
-    "the-open-road": [
-      {
-        "path": "images/the-open-road/hero-road.png",
-        "title": "The Open Road",
-        "caption": "Hero Road"
       }
     ]
   }
