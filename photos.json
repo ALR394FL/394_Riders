@@ -4,9 +4,9 @@
     "the-open-road",
     "community-service",
     "uncategorized",
-    "fundraisers",
+    "leadership",
     "chapter-rides",
-    "leadership"
+    "fundraisers"
   ],
   "albums": {
     "Celebration": [
@@ -35,25 +35,6 @@
         "path": "images/uncategorized/new miles qrcode.png",
         "title": "Uncategorized",
         "caption": "New Miles Qrcode"
-      }
-    ],
-    "fundraisers": [
-      {
-        "path": "images/fundraisers/ event_brevard_angels_poker_run.jpg",
-        "title": "Fundraisers",
-        "caption": "Event Brevard Angels Poker Run"
-      },
-      {
-        "path": "images/fundraisers/overdose.vigil.jpg",
-        "title": "Fundraisers",
-        "caption": "Overdose.vigil"
-      }
-    ],
-    "chapter-rides": [
-      {
-        "path": "images/chapter-rides/coastal-ride.png",
-        "title": "Chapter Rides",
-        "caption": "Coastal Ride"
       }
     ],
     "leadership": [
@@ -96,6 +77,25 @@
         "path": "images/leadership/leader_jon-scannell.jpg",
         "title": "Leadership",
         "caption": "Leader Jon Scannell"
+      }
+    ],
+    "chapter-rides": [
+      {
+        "path": "images/chapter-rides/coastal-ride.png",
+        "title": "Chapter Rides",
+        "caption": "Coastal Ride"
+      }
+    ],
+    "fundraisers": [
+      {
+        "path": "images/fundraisers/ event_brevard_angels_poker_run.jpg",
+        "title": "Fundraisers",
+        "caption": "Event Brevard Angels Poker Run"
+      },
+      {
+        "path": "images/fundraisers/overdose.vigil.jpg",
+        "title": "Fundraisers",
+        "caption": "Overdose.vigil"
       }
     ]
   }
