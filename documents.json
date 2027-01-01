@@ -1,18 +1,18 @@
 {
   "documentOrder": [
-    "community-service",
-    "membership-applications",
-    "ride-waivers",
     "Meeting_minutes",
-    "Meeting_Agenda"
+    "membership-applications",
+    "Meeting_Agenda",
+    "community-service",
+    "ride-waivers"
   ],
   "archives": {
-    "community-service": [
+    "Meeting_minutes": [
       {
-        "path": "documents/community-service/Senior support system.pdf",
-        "title": "Senior Support System",
+        "path": "documents/Meeting_minutes/minutes_June_2026.pdf",
+        "title": "Minutes June 2026",
         "type": "PDF",
-        "label": "Community Service"
+        "label": "Meeting Minutes"
       }
     ],
     "membership-applications": [
@@ -21,6 +21,22 @@
         "title": "1 13 19 Alr Membership Application Fillable",
         "type": "PDF",
         "label": "Membership Applications"
+      }
+    ],
+    "Meeting_Agenda": [
+      {
+        "path": "documents/Meeting_Agenda/July 2026 Meeting Agenda.pdf",
+        "title": "July 2026 Meeting Agenda",
+        "type": "PDF",
+        "label": "Meeting Agenda"
+      }
+    ],
+    "community-service": [
+      {
+        "path": "documents/community-service/Senior support system.pdf",
+        "title": "Senior Support System",
+        "type": "PDF",
+        "label": "Community Service"
       }
     ],
     "ride-waivers": [
@@ -35,22 +51,6 @@
         "title": "Waiver Liability Signature Page For Events",
         "type": "PDF",
         "label": "Ride Waivers"
-      }
-    ],
-    "Meeting_minutes": [
-      {
-        "path": "documents/Meeting_minutes/minutes_June_2026.pdf",
-        "title": "Minutes June 2026",
-        "type": "PDF",
-        "label": "Meeting Minutes"
-      }
-    ],
-    "Meeting_Agenda": [
-      {
-        "path": "documents/Meeting_Agenda/July 2026 Meeting Agenda.pdf",
-        "title": "July 2026 Meeting Agenda",
-        "type": "PDF",
-        "label": "Meeting Agenda"
       }
     ]
   }

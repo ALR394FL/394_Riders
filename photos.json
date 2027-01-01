@@ -1,35 +1,14 @@
 {
   "categoryOrder": [
-    "Celebration",
-    "the-open-road",
-    "community-service",
     "uncategorized",
     "leadership",
     "chapter-rides",
+    "Celebration",
+    "the-open-road",
+    "community-service",
     "fundraisers"
   ],
   "albums": {
-    "Celebration": [
-      {
-        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
-        "title": "Celebration",
-        "caption": "Pxl 20260726 015521523.mp"
-      }
-    ],
-    "the-open-road": [
-      {
-        "path": "images/the-open-road/hero-road.png",
-        "title": "The Open Road",
-        "caption": "Hero Road"
-      }
-    ],
-    "community-service": [
-      {
-        "path": "images/community-service/community-service.png",
-        "title": "Community Service",
-        "caption": "Community Service"
-      }
-    ],
     "uncategorized": [
       {
         "path": "images/uncategorized/new miles qrcode.png",
@@ -84,6 +63,27 @@
         "path": "images/chapter-rides/coastal-ride.png",
         "title": "Chapter Rides",
         "caption": "Coastal Ride"
+      }
+    ],
+    "Celebration": [
+      {
+        "path": "images/Celebration/PXL_20260726_015521523.MP.jpg",
+        "title": "Celebration",
+        "caption": "Pxl 20260726 015521523.mp"
+      }
+    ],
+    "the-open-road": [
+      {
+        "path": "images/the-open-road/hero-road.png",
+        "title": "The Open Road",
+        "caption": "Hero Road"
+      }
+    ],
+    "community-service": [
+      {
+        "path": "images/community-service/community-service.png",
+        "title": "Community Service",
+        "caption": "Community Service"
       }
     ],
     "fundraisers": [
